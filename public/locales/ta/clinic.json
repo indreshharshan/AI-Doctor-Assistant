@@ -1,0 +1,193 @@
+{
+  "clinicDashboard": {
+    "title": "கிளினிக் டேஷ்போர்டு",
+    "subtitle": "அரசு ஆரம்ப சுகாதார நிலையம்",
+    "stats": {
+      "patientsToday": "இன்றைய நோயாளிகள்",
+      "inQueue": "வரிசையில் இருப்பவர்கள்", 
+      "inConsultation": "பரிசோதனையில்",
+      "completed": "முடிக்கப்பட்டவை"
+    },
+    "queue": {
+      "title": "நோயாளிகள் வரிசை",
+      "addPatient": "நோயாளியைச் சேர்",
+      "search": "நோயாளிகளைத் தேடு...",
+      "allStatus": "அனைத்து நிலைகளும்",
+      "waiting": "காத்திருப்பு",
+      "inConsultation": "பரிசோதனையில்",
+      "completed": "முடிக்கப்பட்டவை",
+      "noShow": "வரவில்லை",
+      "noPatients": "வரிசையில் நோயாளிகள் இல்லை",
+      "emergency": "அவசரம்",
+      "actions": {
+        "start": "தொடங்கு",
+        "video": "வீடியோ",
+        "noShow": "வரவில்லை",
+        "inProgress": "செயல்பாட்டில்..."
+      }
+    },
+    "quickActions": {
+      "title": "விரைவான செயல்கள்",
+      "registerPatient": "புதிய நோயாளியைப் பதிவு செய்",
+      "medicineInventory": "மருந்து இருப்பு",
+      "viewReports": "அறிக்கைகளைப் பார்",
+      "refreshData": "தரவைப் புதுப்பி"
+    },
+    "schedule": {
+      "title": "இன்றைய அட்டவணை",
+      "clinicOpens": "கிளினிக் திறக்கும் நேரம்:",
+      "lunchBreak": "மதிய உணவு இடைவேளை:",
+      "clinicCloses": "கிளினிக் மூடும் நேரம்:",
+      "averageWait": "சராசரி காத்திருப்பு நேரம்:"
+    },
+    "notifications": {
+      "title": "சமீபத்திய அறிவிப்புகள்",
+      "connectionRestored": "இணைய இணைப்பு சீரானது",
+      "connectionLost": "இணைய இணைப்பு துண்டிக்கப்பட்டது - ஆஃப்லைனில் இயங்குகிறது",
+      "newPatient": "புதிய நோயாளி சேர்க்கப்பட்டுள்ளார்:",
+      "emergencyPatient": "அவசரம்:",
+      "consultationCompleted": "பரிசோதனை முடிந்தது:"
+    },
+    "status": {
+      "online": "ஆன்லைன்",
+      "offline": "ஆஃப்லைன்",
+      "lastSync": "கடைசி ஒத்திசைவு:"
+    },
+    "emergencyAlert": "{count} அவசர நோயாளி(கள்) காத்திருக்கிறார்கள்"
+  },
+  "patientRegistration": {
+    "title": "நோயாளி பதிவு", 
+    "subtitle": "கணினியில் புதிய நோயாளியைச் சேர்க்கவும்",
+    "personalInfo": {
+      "title": "தனிப்பட்ட தகவல்கள்",
+      "fullName": "முழுப் பெயர்",
+      "age": "வயது",
+      "gender": "பாலினம்",
+      "phone": "தொலைபேசி எண்",
+      "male": "ஆண்",
+      "female": "பெண்", 
+      "other": "மற்றவை"
+    },
+    "locationInfo": {
+      "title": "இடம் தகவல்",
+      "village": "கிராமம்/நகரம்",
+      "emergencyContact": "அவசர தொடர்பு",
+      "address": "முகவரி",
+      "selectVillage": "கிராமம்/நகரத்தைத் தேர்ந்தெடுக்கவும்"
+    },
+    "medicalInfo": {
+      "title": "மருத்துவ தகவல்",
+      "symptoms": "தற்போதைய அறிகுறிகள் / வருகைக்கான காரணம்",
+      "previousIllnesses": "முந்தைய நோய்கள்",
+      "medications": "தற்போதைய மருந்துகள்",
+      "symptomsPlaceholder": "அறிகுறிகள் அல்லது வருகைக்கான காரணத்தை விவரிக்கவும்",
+      "previousPlaceholder": "ஏதேனும் முந்தைய நோய்கள் அல்லது நிபந்தனைகள்",
+      "medicationsPlaceholder": "தற்போதைய மருந்துகள் (ஏதேனும் இருந்தால்)",
+      "recording": "அறிகுறிகளை பதிவு செய்கிறது..."
+    },
+    "serviceSelection": {
+      "title": "தேவையான சேவை",
+      "priority": "முன்னுரிமை நிலை",
+      "normal": "சாதாரண",
+      "high": "உயர்",
+      "emergency": "அவசரம்",
+      "services": {
+        "consultation": "பொதுவான ஆலோசனை",
+        "videoConsultation": "வீடியோ ஆலோசனை", 
+        "vaccination": "தடுப்பூசி",
+        "healthCheckup": "உடல்நலப் பரிசோதனை",
+        "medicineCollection": "மருந்து பெறுதல்",
+        "emergencyCare": "அவசர சிகிச்சை"
+      }
+    },
+    "photo": {
+      "title": "நோயாளி புகைப்படம் (விருப்பத்திற்குரியது)",
+      "takePhoto": "புகைப்படம் எடு",
+      "description": "விருப்பத்திற்குரியது: நோயாளி பதிவுகளுக்காக ஒரு புகைப்படம் எடுக்கவும்"
+    },
+    "actions": {
+      "resetForm": "படிவத்தை மீட்டமை",
+      "cancel": "ரத்துசெய்", 
+      "register": "நோயாளியைப் பதிவு செய்",
+      "registering": "பதிவு செய்கிறது..."
+    },
+    "success": {
+      "title": "நோயாளி வெற்றிகரமாக பதிவு செய்யப்பட்டார்!",
+      "message": "{name} கணினி மற்றும் வரிசையில் சேர்க்கப்பட்டுள்ளார்.",
+      "service": "சேவை:",
+      "priority": "முன்னுரிமை:",
+      "goToDashboard": "டேஷ்போர்டுக்குச் செல்"
+    },
+    "validation": {
+      "nameRequired": "நோயாளி பெயர் தேவை",
+      "ageRequired": "சரியான வயதை உள்ளிடவும் (1-120)",
+      "phoneRequired": "தொலைபேசி எண் தேவை",
+      "phoneInvalid": "சரியான 10 இலக்க தொலைபேசி எண்ணை உள்ளிடவும்",
+      "villageRequired": "கிராமம்/நகரம் தேவை",
+      "symptomsRequired": "தயவுசெய்து அறிகுறிகள் அல்லது வருகைக்கான காரணத்தை விவரிக்கவும்"
+    }
+  },
+  "videoCall": {
+    "title": "வீடியோ ஆலோசனை",
+    "connecting": "வீடியோ அழைப்புடன் இணைகிறது...",
+    "callError": "அழைப்பு பிழை",
+    "retry": "மீண்டும் முயற்சி செய்",
+    "backToDashboard": "டேஷ்போர்டுக்குத் திரும்பு",
+    "patientInfo": {
+      "title": "நோயாளி தகவல்",
+      "name": "பெயர்:",
+      "age": "வயது:",
+      "village": "கிராமம்:",
+      "phone": "தொலைபேசி:",
+      "symptoms": "தற்போதைய அறிகுறிகள்:",
+      "previousVisits": "முந்தைய வருகைகள்:"
+    },
+    "notes": {
+      "title": "ஆலோசனை குறிப்புகள்",
+      "doctorNotes": "மருத்துவரின் குறிப்புகள்:",
+      "staffNotes": "ஊழியர் குறிப்புகள்:",
+      "doctorPlaceholder": "மருத்துவரின் அவதானிப்புகள் மற்றும் பரிந்துரைகள்...",
+      "staffPlaceholder": "ஊழியர் அவதானிப்புகள், மொழிபெயர்ப்பு குறிப்புகள், போன்றவை..."
+    },
+    "controls": {
+      "staffControls": "ஊழியர் கட்டுப்பாடுகள்:",
+      "endCall": "அழைப்பை முடி"
+    },
+    "quickActions": {
+      "title": "விரைவான செயல்கள்",
+      "translationActive": "✓ மொழிபெயர்ப்பு செயலில் உள்ளது",
+      "needTranslation": "மொழிபெயர்ப்பு உதவி தேவை",
+      "sendPrescription": "பரிந்துரைச் சீட்டை அனுப்பு",
+      "scheduleFollowup": "பின்தொடர்தலை திட்டமிடு",
+      "generateReport": "அறிக்கையை உருவாக்கு"
+    },
+    "connection": {
+      "good": "நல்ல இணைப்பு",
+      "medium": "நடுத்தர இணைப்பு", 
+      "poor": "மோசமான இணைப்பு"
+    }
+  },
+  "common": {
+    "loading": "ஏற்றுகிறது...",
+    "error": "பிழை",
+    "success": "வெற்றி",
+    "cancel": "ரத்துசெய்",
+    "save": "சேமி",
+    "delete": "நீக்கு",
+    "edit": "திருத்து",
+    "search": "தேடு",
+    "filter": "வடிகட்டி",
+    "all": "அனைத்தும்",
+    "none": "எதுவுமில்லை",
+    "yes": "ஆம்",
+    "no": "இல்லை",
+    "close": "மூடு",
+    "open": "திற",
+    "closed": "மூடப்பட்டுள்ளது",
+    "minutes": "நிமிடங்கள்",
+    "hours": "மணிநேரங்கள்",
+    "days": "நாட்கள்",
+    "weeks": "வாரங்கள்",
+    "months": "மாதங்கள்"
+  }
+}

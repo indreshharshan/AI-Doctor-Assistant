@@ -1,0 +1,112 @@
+{
+  "header": {
+    "navigation": {
+      "home": "Home",
+      "symptoms": "Symptoms",
+      "findDoctor": "Find Doctor",
+      "fitness": "Fitness & Wellness",
+      "diseaseRisk": "Disease Risk",
+      "skinScreening": "Skin Screening",
+      "dietPlan": "Diet Plan",
+      "clinics": "Nearby Clinics",
+      "appointments": "Appointments"
+    },
+    "actions": {
+      "getStarted": "Get Started",
+      "login": "Login",
+      "logout": "Logout",
+      "welcome": "Welcome"
+    },
+    "language": {
+      "selector": "Language"
+    }
+  },
+  "fitness": {
+    "title": "Start Your Fitness Journey 🚀",
+    "welcomeUser": "Welcome, {{name}}! 👋",
+    "subtitle": "Choose a path that inspires you and begin your transformation today.",
+    "yoga": {
+      "title": "Yoga",
+      "b1": "Improve flexibility",
+      "b2": "Boost mindfulness",
+      "b3": "Stress reduction"
+    },
+    "gym": {
+      "title": "Gym",
+      "b1": "Strength training",
+      "b2": "Cardio endurance",
+      "b3": "Muscle building"
+    },
+    "zumba": {
+      "title": "Zumba",
+      "b1": "Fun dance workouts",
+      "b2": "High energy cardio",
+      "b3": "Burn calories fast"
+    },
+    "meditation": {
+      "title": "Meditation",
+      "b1": "Reduce anxiety",
+      "b2": "Increase focus",
+      "b3": "Emotional balance"
+    },
+    "mentalHealth": {
+      "title": "Mental Health",
+      "b1": "Stress management",
+      "b2": "Better sleep",
+      "b3": "Emotional wellness"
+    },
+    "dietPlan": {
+      "title": "Diet Plan",
+      "b1": "Personalized nutrition",
+      "b2": "Calorie & macros plan",
+      "b3": "Healthy lifestyle goals"
+    }
+  },
+  "diet": {
+    "dashboardTitle": "Diet & Nutrition Dashboard",
+    "dashboardSubtitle": "Crafted specifically for {{name}} based on your biometric profile and dietary goals.",
+    "foodsTab": "Diet Foods & Macros",
+    "scheduleTab": "Personalized 7-Day Plan",
+    "liveAdherence": "Live Diet Adherence & Habit Streak",
+    "adherenceDesc": "Track meals eaten daily to verify compliance and lock in your metabolic target",
+    "groceryButton": "7-Day Grocery List",
+    "snapButton": "AI Plate Snap",
+    "markAsEaten": "Mark as Eaten",
+    "eatenLogged": "Eaten (Logged)",
+    "swapDish": "Swap Dish",
+    "snap": "Snap",
+    "waterTarget": "Hydration Target",
+    "glassesCount": "{{count}} / 8 Glasses"
+  },
+  "diseaseRisk": {
+    "badge": "Machine Learning Health Screening",
+    "title": "AI Disease Risk Prediction",
+    "subtitle": "Trained on the CDC BRFSS dataset to evaluate diabetes and cardiometabolic risk patterns.",
+    "analyzeButton": "Analyze Health Risk",
+    "analyzing": "Running Trained ML Risk Inference...",
+    "downloadPdf": "Download Clinical PDF",
+    "shareWhatsApp": "Share via WhatsApp",
+    "saveRecord": "Save Record",
+    "saved": "Saved to Records",
+    "patientProfile": "1. Patient Profile & Demographics",
+    "bodyMetrics": "2. Body Metrics & Clinical Indicators",
+    "lifestyle": "3. Lifestyle, Nutrition & Mobility",
+    "escalationTitle": "Closed-Loop Doctor Consultation & Escalation",
+    "bookConsult": "Book Consult",
+    "viewProfile": "View Profile"
+  },
+  "actions": {
+    "download": "Download",
+    "share": "Share",
+    "copy": "Copy",
+    "print": "Print",
+    "close": "Close",
+    "back": "Back",
+    "view": "View",
+    "done": "Done"
+  },
+  "findNearbyClinics": {
+    "line1": "Find Nearby",
+    "line2": "Clinics"
+  }
+}

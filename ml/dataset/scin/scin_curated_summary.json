@@ -1,0 +1,39 @@
+{
+  "dataset_name": "Skin Condition Image Network (SCIN)",
+  "source": "Official Google Research / Stanford Medicine (dx-scin-public-data)",
+  "license": "SCIN Data Use License (Attribution required, Re-identification strictly prohibited)",
+  "raw_total_cases": 5033,
+  "gradable_cases": 3108,
+  "ungradable_insufficient_quality_cases": 1925,
+  "classes": [
+    "Eczema",
+    "Allergic Contact Dermatitis",
+    "Urticaria",
+    "Insect Bite",
+    "Folliculitis"
+  ],
+  "min_consensus_weight": 0.5,
+  "downloaded_and_verified_images": 200,
+  "class_distribution": {
+    "Allergic Contact Dermatitis": 40,
+    "Eczema": 40,
+    "Folliculitis": 40,
+    "Insect Bite": 40,
+    "Urticaria": 40
+  },
+  "shot_type_distribution": {
+    "CLOSE_UP": 97,
+    "AT_AN_ANGLE": 56,
+    "AT_DISTANCE": 47
+  },
+  "fitzpatrick_distribution": {
+    "UNSPECIFIED": 106,
+    "FST3": 26,
+    "FST2": 24,
+    "NONE_IDENTIFIED": 17,
+    "FST4": 13,
+    "FST5": 8,
+    "FST6": 3,
+    "FST1": 3
+  }
+}

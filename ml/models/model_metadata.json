@@ -1,0 +1,116 @@
+{
+  "model_type": "Random Forest",
+  "version": "1.0.0",
+  "training_timestamp": "2026-09-23T14:05:05.498211Z",
+  "dataset_name": "UCI CDC Diabetes Health Indicators BRFSS2015",
+  "total_samples": 229474,
+  "train_samples": 183579,
+  "test_samples": 45895,
+  "target_column": "Diabetes_binary",
+  "feature_names": [
+    "HighBP",
+    "HighChol",
+    "CholCheck",
+    "BMI",
+    "Smoker",
+    "Stroke",
+    "HeartDiseaseorAttack",
+    "PhysActivity",
+    "Fruits",
+    "Veggies",
+    "HvyAlcoholConsump",
+    "AnyHealthcare",
+    "NoDocbcCost",
+    "GenHlth",
+    "MentHlth",
+    "PhysHlth",
+    "DiffWalk",
+    "Sex",
+    "Age",
+    "Education",
+    "Income"
+  ],
+  "feature_importances": {
+    "HighBP": 0.2022,
+    "HighChol": 0.0945,
+    "CholCheck": 0.0123,
+    "BMI": 0.1486,
+    "Smoker": 0.0054,
+    "Stroke": 0.0053,
+    "HeartDiseaseorAttack": 0.0285,
+    "PhysActivity": 0.01,
+    "Fruits": 0.005,
+    "Veggies": 0.0042,
+    "HvyAlcoholConsump": 0.0127,
+    "AnyHealthcare": 0.003,
+    "NoDocbcCost": 0.0037,
+    "GenHlth": 0.2047,
+    "MentHlth": 0.0176,
+    "PhysHlth": 0.0313,
+    "DiffWalk": 0.0449,
+    "Sex": 0.011,
+    "Age": 0.1129,
+    "Education": 0.0138,
+    "Income": 0.0283
+  },
+  "evaluation_metrics": {
+    "selected_model": {
+      "model_name": "Random Forest",
+      "accuracy": 0.7203,
+      "precision": 0.3248,
+      "recall": 0.7685,
+      "f1_score": 0.4566,
+      "roc_auc": 0.8172,
+      "confusion_matrix": [
+        [
+          27663,
+          11213
+        ],
+        [
+          1625,
+          5394
+        ]
+      ],
+      "summary": "Experimental Performance: Accuracy = 72.03%, Precision = 32.48%, Recall = 76.85%, ROC-AUC = 0.8172"
+    },
+    "logistic_regression": {
+      "model_name": "Logistic Regression",
+      "accuracy": 0.7143,
+      "precision": 0.3183,
+      "recall": 0.7601,
+      "f1_score": 0.4487,
+      "roc_auc": 0.8106,
+      "confusion_matrix": [
+        [
+          27450,
+          11426
+        ],
+        [
+          1684,
+          5335
+        ]
+      ],
+      "summary": "Experimental Performance: Accuracy = 71.43%, Precision = 31.83%, Recall = 76.01%, ROC-AUC = 0.8106"
+    },
+    "random_forest": {
+      "model_name": "Random Forest",
+      "accuracy": 0.7203,
+      "precision": 0.3248,
+      "recall": 0.7685,
+      "f1_score": 0.4566,
+      "roc_auc": 0.8172,
+      "confusion_matrix": [
+        [
+          27663,
+          11213
+        ],
+        [
+          1625,
+          5394
+        ]
+      ],
+      "summary": "Experimental Performance: Accuracy = 72.03%, Precision = 32.48%, Recall = 76.85%, ROC-AUC = 0.8172"
+    }
+  },
+  "disclaimer": "This model provides statistical risk estimation based on population health surveys and does not constitute medical diagnosis or advice."
+}

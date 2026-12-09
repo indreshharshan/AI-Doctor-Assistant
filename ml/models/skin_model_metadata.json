@@ -1,0 +1,194 @@
+{
+  "model_architecture": "EfficientNet-B0 (Transfer Learning)",
+  "framework": "PyTorch 2.14.1+cpu",
+  "dataset": "Google SCIN Curated Multi-Class",
+  "num_classes": 5,
+  "classes": [
+    "Allergic Contact Dermatitis",
+    "Eczema",
+    "Folliculitis",
+    "Insect Bite",
+    "Urticaria"
+  ],
+  "input_resolution": "224x224 RGB",
+  "total_images": 200,
+  "train_samples": 137,
+  "val_samples": 26,
+  "test_samples": 37,
+  "test_metrics": {
+    "accuracy": 0.2703,
+    "macro_f1": 0.2487,
+    "macro_precision": 0.2164,
+    "macro_recall": 0.3289,
+    "confusion_matrix": [
+      [
+        3,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        1,
+        3,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        2,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        2,
+        4,
+        0
+      ],
+      [
+        6,
+        2,
+        4,
+        1,
+        0
+      ]
+    ],
+    "class_report": {
+      "Allergic Contact Dermatitis": {
+        "precision": 0.25,
+        "recall": 0.5,
+        "f1-score": 0.3333333333333333,
+        "support": 6.0
+      },
+      "Eczema": {
+        "precision": 0.25,
+        "recall": 0.2,
+        "f1-score": 0.2222222222222222,
+        "support": 5.0
+      },
+      "Folliculitis": {
+        "precision": 0.18181818181818182,
+        "recall": 0.5,
+        "f1-score": 0.26666666666666666,
+        "support": 4.0
+      },
+      "Insect Bite": {
+        "precision": 0.4,
+        "recall": 0.4444444444444444,
+        "f1-score": 0.42105263157894735,
+        "support": 9.0
+      },
+      "Urticaria": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 13.0
+      },
+      "accuracy": 0.2702702702702703,
+      "macro avg": {
+        "precision": 0.2163636363636364,
+        "recall": 0.3288888888888889,
+        "f1-score": 0.2486549707602339,
+        "support": 37.0
+      },
+      "weighted avg": {
+        "precision": 0.1912776412776413,
+        "recall": 0.2702702702702703,
+        "f1-score": 0.2153311205942785,
+        "support": 37.0
+      }
+    }
+  },
+  "training_history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.6246,
+      "train_acc": 0.2336,
+      "val_loss": 1.5435,
+      "val_acc": 0.3846
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.5154,
+      "train_acc": 0.3358,
+      "val_loss": 1.569,
+      "val_acc": 0.3077
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.4145,
+      "train_acc": 0.5109,
+      "val_loss": 1.5914,
+      "val_acc": 0.3077
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.3012,
+      "train_acc": 0.7299,
+      "val_loss": 1.5983,
+      "val_acc": 0.2308
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.2295,
+      "train_acc": 0.7664,
+      "val_loss": 1.5951,
+      "val_acc": 0.2308
+    },
+    {
+      "epoch": 6,
+      "train_loss": 1.1983,
+      "train_acc": 0.7737,
+      "val_loss": 1.6015,
+      "val_acc": 0.2308
+    },
+    {
+      "epoch": 7,
+      "train_loss": 1.1458,
+      "train_acc": 0.8029,
+      "val_loss": 1.6003,
+      "val_acc": 0.2308
+    },
+    {
+      "epoch": 8,
+      "train_loss": 1.1009,
+      "train_acc": 0.8321,
+      "val_loss": 1.6116,
+      "val_acc": 0.2308
+    },
+    {
+      "epoch": 9,
+      "train_loss": 1.0791,
+      "train_acc": 0.7956,
+      "val_loss": 1.6155,
+      "val_acc": 0.2308
+    },
+    {
+      "epoch": 10,
+      "train_loss": 1.0378,
+      "train_acc": 0.8248,
+      "val_loss": 1.6159,
+      "val_acc": 0.2308
+    },
+    {
+      "epoch": 11,
+      "train_loss": 1.0065,
+      "train_acc": 0.9051,
+      "val_loss": 1.6068,
+      "val_acc": 0.2692
+    },
+    {
+      "epoch": 12,
+      "train_loss": 1.0343,
+      "train_acc": 0.854,
+      "val_loss": 1.6074,
+      "val_acc": 0.2308
+    }
+  ],
+  "best_val_loss": 1.5435,
+  "disclaimer": "Experimental prototype trained on SCIN dataset. For educational and screening triage research only. Not FDA/CE cleared for medical diagnosis."
+}

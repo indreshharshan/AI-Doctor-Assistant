@@ -1,0 +1,23 @@
+{
+  "class_to_idx": {
+    "Allergic Contact Dermatitis": 0,
+    "Eczema": 1,
+    "Folliculitis": 2,
+    "Insect Bite": 3,
+    "Urticaria": 4
+  },
+  "idx_to_class": {
+    "0": "Allergic Contact Dermatitis",
+    "1": "Eczema",
+    "2": "Folliculitis",
+    "3": "Insect Bite",
+    "4": "Urticaria"
+  },
+  "classes": [
+    "Allergic Contact Dermatitis",
+    "Eczema",
+    "Folliculitis",
+    "Insect Bite",
+    "Urticaria"
+  ]
+}

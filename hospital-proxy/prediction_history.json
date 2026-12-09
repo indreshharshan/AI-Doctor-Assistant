@@ -1,0 +1,173 @@
+[
+  {
+    "id": "mw539i8bkzvms",
+    "userId": "user_mue7mvqv",
+    "patientName": "indreshharshan",
+    "timestamp": "2026-11-06T14:47:38.123Z",
+    "riskScore": 43.6,
+    "riskLevel": "MODERATE",
+    "riskColor": "#F59E0B",
+    "contributingFactors": [
+      {
+        "factor": "Elevated Blood Cholesterol",
+        "impact": "High",
+        "detail": "High LDL and dyslipidemia compound microvascular and cardiometabolic risks."
+      },
+      {
+        "factor": "Sedentary Lifestyle (No regular physical activity)",
+        "impact": "Moderate",
+        "detail": "Physical inactivity reduces glucose uptake by skeletal muscle tissue."
+      },
+      {
+        "factor": "Smoking History",
+        "impact": "Moderate",
+        "detail": "Nicotine exposure increases systemic inflammation and impairs cellular insulin action."
+      },
+      {
+        "factor": "Difficulty Walking or Mobility Limitations",
+        "impact": "Moderate",
+        "detail": "Mobility challenges reduce daily caloric expenditure and aerobic capacity."
+      },
+      {
+        "factor": "Low Dietary Fiber & Micronutrient Intake",
+        "impact": "Low",
+        "detail": "Diets deficient in fresh vegetables and whole fruits lack protective antioxidants and soluble fiber."
+      }
+    ],
+    "generalGuidance": [
+      "Consider annual routine metabolic health check-ups with your primary care provider.",
+      "Incorporate at least 150 minutes of moderate-intensity aerobic exercise weekly (e.g. brisk walking, cycling).",
+      "Prioritize whole grains, leafy green vegetables, lean proteins, and reduce refined carbohydrates.",
+      "Discuss smoking cessation strategies and support resources with a healthcare professional.",
+      "Always discuss any major dietary or exercise changes with your healthcare provider."
+    ],
+    "inputs": {
+      "patientName": "indreshharshan",
+      "Sex": 1,
+      "Age": 6,
+      "heightCm": 170,
+      "weightKg": 69,
+      "BMI": 23.9,
+      "HighBP": 0,
+      "HighChol": 1,
+      "CholCheck": 1,
+      "Smoker": 1,
+      "Stroke": 0,
+      "HeartDiseaseorAttack": 0,
+      "PhysActivity": 0,
+      "Fruits": 0,
+      "Veggies": 0,
+      "HvyAlcoholConsump": 0,
+      "AnyHealthcare": 1,
+      "NoDocbcCost": 0,
+      "GenHlth": 3,
+      "MentHlth": 0,
+      "PhysHlth": 0,
+      "DiffWalk": 1,
+      "Education": 5,
+      "Income": 6,
+      "userId": "user_mue7mvqv"
+    },
+    "modelVersion": "1.0.0"
+  },
+  {
+    "id": "mv7xtx5rgmb1c",
+    "userId": "user_mue7mvqv",
+    "patientName": "indreshharshan",
+    "timestamp": "2026-10-14T09:59:09.087Z",
+    "riskScore": 21.6,
+    "riskLevel": "LOW",
+    "riskColor": "#10B981",
+    "contributingFactors": [
+      {
+        "factor": "Elevated Blood Cholesterol",
+        "impact": "High",
+        "detail": "High LDL and dyslipidemia compound microvascular and cardiometabolic risks."
+      }
+    ],
+    "generalGuidance": [
+      "Maintain your current positive physical activity and healthy nutritional routines.",
+      "Continue periodic routine health evaluations and preventative wellness practices.",
+      "Ensure consistent sleep hygiene (7-8 hours nightly) and stress management.",
+      "Always discuss any major dietary or exercise changes with your healthcare provider."
+    ],
+    "inputs": {
+      "patientName": "indreshharshan",
+      "Sex": 1,
+      "Age": 6,
+      "heightCm": 170,
+      "weightKg": 72,
+      "BMI": 24.9,
+      "HighBP": 0,
+      "HighChol": 1,
+      "CholCheck": 1,
+      "Smoker": 0,
+      "Stroke": 0,
+      "HeartDiseaseorAttack": 0,
+      "PhysActivity": 1,
+      "Fruits": 1,
+      "Veggies": 1,
+      "HvyAlcoholConsump": 0,
+      "AnyHealthcare": 1,
+      "NoDocbcCost": 0,
+      "GenHlth": 2,
+      "MentHlth": 0,
+      "PhysHlth": 0,
+      "DiffWalk": 0,
+      "Education": 5,
+      "Income": 6,
+      "userId": "user_mue7mvqv"
+    },
+    "modelVersion": "1.0.0"
+  },
+  {
+    "id": "mv7r5q6muw8ei",
+    "userId": "user_mue7mvqv",
+    "patientName": "indreshharshan",
+    "timestamp": "2026-10-14T06:52:22.606Z",
+    "riskScore": 10.7,
+    "riskLevel": "LOW",
+    "riskColor": "#10B981",
+    "contributingFactors": [
+      {
+        "factor": "Healthy Lifestyle Baseline",
+        "impact": "Positive",
+        "detail": "No major primary metabolic risk flags detected in reported indicators."
+      }
+    ],
+    "generalGuidance": [
+      "Maintain your current positive physical activity and healthy nutritional routines.",
+      "Continue periodic routine health evaluations and preventative wellness practices.",
+      "Ensure consistent sleep hygiene (7-8 hours nightly) and stress management.",
+      "Always discuss any major dietary or exercise changes with your healthcare provider."
+    ],
+    "inputs": {
+      "patientName": "indreshharshan",
+      "Sex": 0,
+      "Age": 6,
+      "heightCm": 170,
+      "weightKg": 72,
+      "BMI": 24.9,
+      "HighBP": 0,
+      "HighChol": 0,
+      "CholCheck": 1,
+      "Smoker": 0,
+      "Stroke": 0,
+      "HeartDiseaseorAttack": 0,
+      "PhysActivity": 1,
+      "Fruits": 1,
+      "Veggies": 1,
+      "HvyAlcoholConsump": 0,
+      "AnyHealthcare": 1,
+      "NoDocbcCost": 0,
+      "GenHlth": 2,
+      "MentHlth": 0,
+      "PhysHlth": 0,
+      "DiffWalk": 0,
+      "Education": 5,
+      "Income": 6,
+      "userId": "user_mue7mvqv"
+    },
+    "modelVersion": "1.0.0"
+  }
+]
