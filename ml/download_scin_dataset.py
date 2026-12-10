@@ -9,14 +9,12 @@ License: SCIN Data Use License (Strictly prohibits re-identification)
 """
 
 import os
-import sys
 import ast
 import json
 import time
 import argparse
 import urllib.request
 import concurrent.futures
-from collections import Counter
 import pandas as pd
 from PIL import Image
 
@@ -239,8 +237,9 @@ def verify_images(df, data_dir):
     return df_valid
 
 def main():
+    default_data_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dataset", "scin")
     parser = argparse.ArgumentParser(description="Download and curate SCIN dataset for skin disease classification")
-    parser.add_argument("--data_dir", type=str, default=r"d:\AI-Doctor\ml\dataset\scin", help="Local directory for SCIN dataset")
+    parser.add_argument("--data_dir", type=str, default=default_data_dir, help="Local directory for SCIN dataset")
     parser.add_argument("--classes", nargs="+", default=DEFAULT_TOP_CLASSES, help="Target conditions to include")
     parser.add_argument("--max_per_class", type=int, default=40, help="Max images per class (default 40 for fast verified setup, set 0 for all)")
     parser.add_argument("--workers", type=int, default=8, help="Number of concurrent worker threads")

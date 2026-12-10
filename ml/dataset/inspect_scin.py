@@ -1,8 +1,9 @@
+import os
 import pandas as pd
-import json
 
-cases = pd.read_csv(r'd:\AI-Doctor\ml\dataset\scin\scin_cases.csv')
-labels = pd.read_csv(r'd:\AI-Doctor\ml\dataset\scin\scin_labels.csv')
+SCIN_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'scin')
+cases = pd.read_csv(os.path.join(SCIN_DIR, 'scin_cases.csv'))
+labels = pd.read_csv(os.path.join(SCIN_DIR, 'scin_labels.csv'))
 
 print(f"Total cases: {len(cases)}")
 print(f"Total labels: {len(labels)}")

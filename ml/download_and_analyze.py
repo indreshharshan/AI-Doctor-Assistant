@@ -3,8 +3,10 @@ import json
 import pandas as pd
 import numpy as np
 
-os.makedirs(r'd:\AI-Doctor\ml\dataset', exist_ok=True)
-csv_dest = r'd:\AI-Doctor\ml\dataset\diabetes_binary_5050split_health_indicators_BRFSS2015.csv'
+ML_DIR = os.path.dirname(os.path.abspath(__file__))
+DATASET_DIR = os.path.join(ML_DIR, 'dataset')
+os.makedirs(DATASET_DIR, exist_ok=True)
+csv_dest = os.path.join(DATASET_DIR, 'diabetes_binary_5050split_health_indicators_BRFSS2015.csv')
 
 print("Attempting to fetch CDC Diabetes dataset (UCI ID 891)...")
 
@@ -82,7 +84,8 @@ if df is not None:
         "feature_types": {col: str(dtype) for col, dtype in df.dtypes.items()}
     }
 
-    with open(r'd:\AI-Doctor\ml\dataset\dataset_summary.json', 'w') as f:
+    summary_dest = os.path.join(DATASET_DIR, 'dataset_summary.json')
+    with open(summary_dest, 'w') as f:
         json.dump(summary, f, indent=2)
     print("\nDataset analysis complete and summary written to ml/dataset/dataset_summary.json")
 else:

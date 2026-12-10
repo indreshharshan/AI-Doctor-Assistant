@@ -13,7 +13,8 @@ import torch.nn as nn
 import torchvision.transforms as transforms
 import torchvision.models as models
 
-MODELS_DIR = r"d:\AI-Doctor\ml\models"
+ML_DIR = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+MODELS_DIR = os.path.join(ML_DIR, "models")
 MODEL_WEIGHTS_PATH = os.path.join(MODELS_DIR, "skin_disease_model.pth")
 CLASS_MAPPING_PATH = os.path.join(MODELS_DIR, "skin_classes.json")
 METADATA_PATH = os.path.join(MODELS_DIR, "skin_model_metadata.json")

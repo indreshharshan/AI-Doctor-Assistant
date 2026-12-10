@@ -1,10 +1,12 @@
+import os
 import pandas as pd
 import ast
 import json
 from collections import Counter
 
-cases = pd.read_csv(r'd:\AI-Doctor\ml\dataset\scin\scin_cases.csv')
-labels = pd.read_csv(r'd:\AI-Doctor\ml\dataset\scin\scin_labels.csv')
+SCIN_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'scin')
+cases = pd.read_csv(os.path.join(SCIN_DIR, 'scin_cases.csv'))
+labels = pd.read_csv(os.path.join(SCIN_DIR, 'scin_labels.csv'))
 
 # Merge on case_id
 merged = pd.merge(cases, labels, on='case_id', how='inner')

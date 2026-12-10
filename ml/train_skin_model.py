@@ -3,7 +3,6 @@ Train PyTorch Skin Disease Classifier on Curated SCIN Dataset
 """
 
 import os
-import sys
 import json
 import random
 import numpy as np
@@ -24,9 +23,10 @@ random.seed(SEED)
 np.random.seed(SEED)
 torch.manual_seed(SEED)
 
-DATA_DIR = r"d:\AI-Doctor\ml\dataset\scin"
+ML_DIR = os.path.dirname(os.path.abspath(__file__))
+DATA_DIR = os.path.join(ML_DIR, "dataset", "scin")
 MANIFEST_PATH = os.path.join(DATA_DIR, "scin_curated_multiclass.csv")
-MODELS_DIR = r"d:\AI-Doctor\ml\models"
+MODELS_DIR = os.path.join(ML_DIR, "models")
 os.makedirs(MODELS_DIR, exist_ok=True)
 
 MODEL_SAVE_PATH = os.path.join(MODELS_DIR, "skin_disease_model.pth")
