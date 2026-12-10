@@ -2,8 +2,8 @@ services:
   - type: web
     name: ai-doctor-assistant
     env: static
-    buildCommand: npm ci && npm run build
-    staticPublishPath: ./dist
+    buildCommand: cd frontend && npm ci && npm run build
+    staticPublishPath: ./frontend/dist
     routes:
       - type: redirect
         source: /*
