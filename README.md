@@ -1,9 +1,8 @@
 <div align="center">
-                                       Gramin Care: AI Doctor Assistant ❤️🩺
+
+# **Gramin Care: AI Doctor Assistant ❤️🩺**
   
 <img width="1250" height="603" alt="image" src="https://github.com/user-attachments/assets/0bd0e5fc-cbd3-4cfc-8a13-e80f7ea9c749" />
-
-
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
 ![Node](https://img.shields.io/badge/Node.js-20-339933?logo=nodedotjs&logoColor=white)
@@ -88,6 +87,6 @@ Preliminary educational screening only. Not a replacement for qualified doctors 
 
 <div align="center">
 
-**Design & Developed by Indresh Harshan ❤️🩺**
+**Design & Developed by Indresh Harshan❤️🩺**
 
 </div>
