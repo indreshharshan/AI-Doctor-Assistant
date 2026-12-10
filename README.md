@@ -2,7 +2,7 @@
 
 # **Gramin Care: AI Doctor Assistant ❤️🩺**
   
-<img width="1250" height="603" alt="image" src="https://github.com/user-attachments/assets/0bd0e5fc-cbd3-4cfc-8a13-e80f7ea9c749"https://ai-doctor-assist.vercel.app/ />
+<img width="1250" height="603" alt="image" src="https://github.com/user-attachments/assets/0bd0e5fc-cbd3-4cfc-8a13-e80f7ea9c749"/>
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
 ![Node](https://img.shields.io/badge/Node.js-20-339933?logo=nodedotjs&logoColor=white)
