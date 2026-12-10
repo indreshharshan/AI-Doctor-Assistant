@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Gramin Care - AI Doctor Assistant" width="100%"/>
+<img width="1250" height="603" alt="image" src="https://github.com/user-attachments/assets/0bd0e5fc-cbd3-4cfc-8a13-e80f7ea9c749" />
+
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
 ![Node](https://img.shields.io/badge/Node.js-20-339933?logo=nodedotjs&logoColor=white)
@@ -38,7 +39,7 @@ Every key feature has a **client-side fallback**, so the app still works if the 
 ## 🚀 Quick Start
 
 ```bash
-git clone https://github.com/<your-username>/AI-Doctor.git
+git clone https://github.com/<indreshharshan>/AI-Doctor.git
 cd AI-Doctor
 
 # ML dependencies
@@ -85,6 +86,6 @@ Preliminary educational screening only. Not a replacement for qualified doctors 
 
 <div align="center">
 
-**Design & Developed by Indresh Harshan**
+**Design & Developed by Indresh Harshan ❤️🩺**
 
 </div>
