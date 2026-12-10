@@ -3,7 +3,7 @@
  * Connects React UI to the Express/PyTorch backend for skin condition screening.
  */
 
-const API_BASE = 'http://localhost:3003';
+const API_BASE = import.meta.env.VITE_API_BASE_URL || 'http://localhost:3003';
 
 export const checkModelStatus = async () => {
   try {

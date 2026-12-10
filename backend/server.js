@@ -4,6 +4,7 @@ const axios = require('axios');
 
 const app = express();
 const PORT = process.env.PORT || 3003;
+const PYTHON_CMD = process.env.PYTHON_BIN || (process.platform === 'win32' ? 'python' : 'python3');
 
 // Enable CORS for all routes
 app.use(cors());
@@ -199,7 +200,7 @@ app.post('/api/ai/disease-risk', (req, res) => {
 
   const scriptPath = path.join(__dirname, '..', 'ml', 'cli_predict.py');
   
-  const pyProcess = spawn('python', [scriptPath]);
+  const pyProcess = spawn(PYTHON_CMD, [scriptPath]);
   let stdoutData = '';
   let stderrData = '';
 
@@ -350,7 +351,7 @@ app.post('/api/skin-screening/predict', (req, res) => {
     const tempFilePath = req.file.path;
     const scriptPath = path.join(__dirname, '..', 'ml', 'prediction', 'predict_skin.py');
 
-    const pyProcess = spawn('python', [scriptPath, tempFilePath]);
+    const pyProcess = spawn(PYTHON_CMD, [scriptPath, tempFilePath]);
     let stdoutData = '';
     let stderrData = '';
 

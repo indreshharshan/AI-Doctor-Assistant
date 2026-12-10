@@ -4,7 +4,7 @@
  * based on the trained UCI CDC Random Forest parameters.
  */
 
-const API_BASE = 'http://localhost:3003';
+const API_BASE = import.meta.env.VITE_API_BASE_URL || 'http://localhost:3003';
 
 export const analyzeDiseaseRisk = async (formData, userId = 'guest_user') => {
   try {
