@@ -52,13 +52,6 @@ cd backend && npm install && node server.js
 cd frontend && npm install && npm run dev
 ```
 
-Create `frontend/.env`:
-
-```env
-VITE_API_BASE_URL=http://localhost:3003
-VITE_GROQ_API_KEY=your_groq_api_key
-```
-
 ## 📡 API
 
 | Method | Endpoint | Purpose |
