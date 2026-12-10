@@ -1,75 +1,92 @@
-# AI Doctor Assistant (Gramin Care)
+<div align="center">
 
-AI-driven rural healthcare platform offering symptom analysis, doctor discovery, tele-consultation, and empirical machine learning screenings.
+# **Gramin Care: AI Doctor Assistant ❤️🩺**
+  
+<img width="1250" height="603" alt="image" src="https://github.com/user-attachments/assets/0bd0e5fc-cbd3-4cfc-8a13-e80f7ea9c749"/>
 
----
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
+![Node](https://img.shields.io/badge/Node.js-20-339933?logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
-## AI Skin Condition Screening Module (Powered by Google SCIN)
 
-Empirical computer vision module for preliminary educational screening of common dermatological rash patterns using the official Skin Condition Image Network (SCIN) dataset (Google Research & Stanford Medicine).
-
-### 1. Supported Classes (5-Class Dermatologist Curated Baseline)
-- **Eczema** (Atopic Dermatitis)
-- **Allergic Contact Dermatitis**
-- **Urticaria** (Hives)
-- **Insect Bite**
-- **Folliculitis**
+</div>
 
 ---
 
-### 2. Dataset Pipeline & Licensing
-- **License:** SCIN Data Use Public License (Attribution required; Re-identification of subjects strictly prohibited).
-- **Dataset Location:** `ml/dataset/scin/`
-- **Data Curation:** Ungradable cases (`NO_IMAGE_QUALITY_INSUFFICIENT`) and ambiguous split differentials (`weight < 0.50`) are excluded to preserve ground-truth clinical integrity.
-- **Download Command:**
-  ```powershell
-  # Download curated dataset cohort
-  python ml/download_scin_dataset.py --max_per_class 40
+## 📖 About
 
-  # Or download all available images for top classes
-  python ml/download_scin_dataset.py --max_per_class 0
-  ```
+AI-driven rural healthcare platform offering symptom analysis, disease-risk prediction, skin screening, diet & fitness plans, doctor discovery and tele-consultation. Built as a 3-tier monorepo:
 
----
+| Folder | Stack |
+|---|---|
+| `frontend/` | React 19, Vite, Tailwind CSS, Framer Motion, React Router, i18next |
+| `backend/` | Node.js, Express, Multer, CORS |
+| `ml/` | Python, scikit-learn, pandas, PyTorch, torchvision |
 
-### 3. Model Architecture & Training
-- **Framework:** PyTorch (`torch`, `torchvision`)
-- **Backbone:** Transfer learning with `EfficientNet-B0` (ImageNet pretrained)
-- **Patient-Level Split:** Split strictly on `case_id` so identical patient cases never leak between Train (70%), Validation (15%), and Test (15%).
-- **Training Command:**
-  ```powershell
-  python ml/train_skin_model.py
-  ```
-- **Saved Artifacts:**
-  - `ml/models/skin_disease_model.pth`
-  - `ml/models/skin_classes.json`
-  - `ml/models/skin_model_metadata.json`
+Every key feature has a **client-side fallback**, so the app still works if the server is down.
 
----
+## ✨ Features
 
-### 4. Running the Application
+| Module | What it does |
+|---|---|
+| 🗣️ **Symptom Triage** | Voice input, guided form, and Groq-powered AI chatbot |
+| ❤️ **Disease Risk** | Random Forest on CDC BRFSS data → risk score, factors, A4 PDF report, WhatsApp share, specialist booking |
+| 🔬 **Skin Screening** | EfficientNet-B0 on Google SCIN → ranked conditions, urgency level, guidance |
+| 🥗 **Fitness & Diet** | Yoga, Gym, Zumba, Meditation, Mental Health + 7-day Desi diet plan with smart swaps, habit streaks, grocery list, AI Plate Snap |
+| 🏥 **Care Access** | Clinic discovery, doctor booking, video consultation |
 
-#### A. Backend Proxy & ML API (Port 3003)
-```powershell
-cd hospital-proxy
-npm install
-node server.js
+## 🚀 Quick Start
+
+```bash
+git clone https://github.com/<indreshharshan>/AI-Doctor.git
+cd AI-Doctor
+
+# ML dependencies
+cd ml && python -m venv venv && source venv/bin/activate   # Windows: venv\Scripts\activate
+pip install -r requirements.txt && cd ..
+
+# Backend (port 3003)
+cd backend && npm install && node server.js
+
+# Frontend (port 5173) - new terminal
+cd frontend && npm install && npm run dev
 ```
-Endpoints:
-- `GET http://localhost:3003/api/skin-screening/status`
-- `POST http://localhost:3003/api/skin-screening/predict` (multipart `image` upload)
 
-#### B. Frontend Application (Port 5173)
-```powershell
-npm run dev
-# Or production build:
-npm run build
+## 📡 API
+
+| Method | Endpoint | Purpose |
+|---|---|---|
+| `POST` | `/api/ai/disease-risk` | Disease risk prediction |
+| `GET` | `/api/skin-screening/status` | Skin service status |
+| `POST` | `/api/skin-screening/predict` | Skin image prediction (multipart `image`) |
+| `GET` | `/api/hospitals` | Nearby clinics |
+
+## 🧠 ML Models
+
+**Disease Risk** — Random Forest (`best_diabetes_model.joblib`, `scaler.joblib`) trained on CDC BRFSS.
+
+**Skin Screening** — EfficientNet-B0 (ImageNet pretrained) on the [Google SCIN](https://github.com/google-research-datasets/scin) dataset. Classes: Eczema, Allergic Contact Dermatitis, Urticaria, Insect Bite, Folliculitis. Split by `case_id` (70/15/15) to prevent patient leakage.
+
+```bash
+python ml/download_scin_dataset.py --max_per_class 40
+python ml/train_skin_model.py
 ```
-Routes:
-- `/skin-screening` or `/skin-disease-screening`
-- Integrates directly with `/find-doctor?specialty=Dermatologist` for clinical follow-up.
+
+## ☁️ Deployment
+
+- **Frontend → Vercel:** `npm run build` (output `dist/`), using `frontend/vercel.json`. Set `VITE_API_BASE_URL` and `VITE_GROQ_API_KEY`.
+- **Backend + ML → Render / Railway:** root `Dockerfile` (Node 20 + Python venv + CPU PyTorch).
+
+## ⚕️ Disclaimer
+
+Preliminary educational screening only. Not a replacement for qualified doctors and not a confirmed diagnosis. Uploaded images are processed temporarily and deleted right after inference. SCIN data: attribution required, re-identification prohibited.
 
 ---
 
-### 5. Medical Safety & Privacy Disclaimer
-This system provides preliminary educational screening. It does not replace qualified dermatologists or provide confirmed clinical diagnoses. Uploaded images are processed in-memory/temporarily and deleted immediately after inference.
+<div align="center">
+
+**Design & Developed by Indresh Harshan❤️🩺**
+
+</div>
